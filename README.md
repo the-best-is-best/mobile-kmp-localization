@@ -1,3 +1,5 @@
+> [TBIB Kotlin 2.5 JVM modules and MIT license](tbib/README.md)
+
 # KMPLocalization 🌍
 
 **KMPLocalization** is a high-performance, type-safe **Kotlin Multiplatform (KMP)** localization and
